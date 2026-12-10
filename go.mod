@@ -3,7 +3,7 @@ module github.com/jwx-go/hpkepq/v4
 go 1.26.10
 
 require (
-	github.com/lestrrat-go/jwx/v4 v4.7.1
+	github.com/lestrrat-go/jwx/v4 v4.7.2
 	github.com/stretchr/testify v1.12.1
 )
 
